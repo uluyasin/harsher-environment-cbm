@@ -1,0 +1,4 @@
+where,quantity,reproduced,paper,check,status
+Section 8.5,run time of the exact algorithm grows like m^k: k,2.8,2.7,machine,machine-dependent
+Section 8.5,median run time for m = 2 (ms; 'a few milliseconds'),5.4,a few,machine,machine-dependent
+Section 8.5,median run time for m = 64 (s; 'about 40 seconds'),43,about 40,machine,machine-dependent

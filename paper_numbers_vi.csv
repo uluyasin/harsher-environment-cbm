@@ -1,0 +1,30 @@
+where,quantity,reproduced,paper,check,status
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 500",4.3e-06,4.3e-06,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 1,000",9.4e-07,9.4e-07,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 2,000",2.9e-07,2.9e-07,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 5,000",4.3e-08,4.3e-08,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 10,000",8.5e-09,8.5e-09,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 20,000",2.9e-09,2.9e-09,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 500",2.5e-06,2.5e-06,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 1,000",1.0e-06,1.0e-06,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 2,000",3.3e-07,3.3e-07,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 5,000",4.5e-08,4.5e-08,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 10,000",1.2e-08,1.2e-08,round,ok
+Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 20,000",2.5e-09,2.5e-09,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 500",1.9e-05,1.9e-05,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 1,000",7.4e-06,7.4e-06,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 2,000",1.7e-06,1.7e-06,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 5,000",2.3e-07,2.3e-07,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 10,000",8.0e-08,8.0e-08,round,ok
+Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 20,000",6.6e-09,6.6e-09,round,ok
+Table S1,"Example 1, r2 = 1.05 (m = 3): time of the exact algorithm (s)",0.0406,0.0390,machine,machine-dependent
+Table S1,"Benchmark, monotone environment (m = 8): time of the exact algorithm (s)",0.0650,0.0622,machine,machine-dependent
+Table S1,"Benchmark, non-monotone environment (m = 8): time of the exact algorithm (s)",0.173,0.170,machine,machine-dependent
+Section 8.5,exact algorithm: shortest time (ms),41,39,machine,machine-dependent
+Section 8.5,exact algorithm: longest time (ms),173,170,machine,machine-dependent
+Section 8.5,"value iteration: smallest grid reaching error 1e-8, smallest over the cases","10,000","10,000",round,ok
+Section 8.5,"value iteration: smallest grid reaching error 1e-8, largest over the cases","20,000","20,000",round,ok
+Section 8.5,value iteration at that grid: times slower than the exact algorithm (min),7,7,machine,machine-dependent
+Section 8.5,value iteration at that grid: times slower than the exact algorithm (max),260,273,machine,machine-dependent
+Section 8.5,cases and grids where value iteration is faster,"Benchmark, non-monotone environment (m = 8): N = 500;1000;2000","non-monotone benchmark, N <= 2,000",machine,machine-dependent
+Section 8.5,"non-monotone benchmark: smallest error of value iteration with N <= 2,000",1.7e-06,1.7e-06,round,ok

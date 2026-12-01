@@ -1,0 +1,4 @@
+case,exact_time_s,smallest_N_error_le_1e_8,vi_time_at_that_N_s,ratio,grids_where_vi_faster,smallest_error_among_faster_grids
+"Benchmark, monotone environment (m = 8)",0.06497109995689243,20000,16.913454700028524,260.3227390524465,,
+"Benchmark, non-monotone environment (m = 8)",0.17258450004737824,20000,1.6163050000322983,9.365296417630708,500;1000;2000,1.6742181117024302e-06
+"Example 1, r2 = 1.05 (m = 3)",0.04056019999552518,10000,0.28658950002864003,7.065781235305993,,

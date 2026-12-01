@@ -1,0 +1,9 @@
+where,quantity,reproduced,paper,check,status
+Section 9,xi(2) for p23 = 0.05,0.626,0.626,round,ok
+Section 9,xi(2) for p23 = 0.30,0.692,0.692,round,ok
+Section 9,xi(2) increases with p23,true,true,true,ok
+Section 9,range of xi(1) over p23 ('stays near 0.604'),0.6038-0.6047,near 0.604,info,info
+Section 9,break-even r2* - 1 for p23 = 0.05,5.8%,5.8%,round,ok
+Section 9,break-even r2* - 1 for p23 = 0.30,29.5%,29.5%,round,ok
+Section 9,break-even r2* for p23 = 0.20 (Example 1),1.2078,1.2078,round,ok
+Section 9,percent of extra speed offset per percentage point of storm probability,0.94,about 1,info,info

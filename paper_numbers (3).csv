@@ -1,0 +1,75 @@
+where,quantity,reproduced,paper,check,status
+"Section 5, Example 1",a = lam c2 - c1,8.5,8.5,round,ok
+"Section 5, Example 1",(C1) requires r < q psi / ln[lam (c2 - c1) / ((1 - lam) c1)] (rounded down),1.9448,1.9448,round,ok
+"Section 5, Example 1",(C2) requires r3 >= q psi / ln[lam c2 / c1] (rounded up),4.4419,4.4419,round,ok
+"Section 5, Example 1","row tail sums of P, k = 2","(0.10,0.25,0.60)","(0.10,0.25,0.60)",round,ok
+"Section 5, Example 1","row tail sums of P, k = 3","(0,0.20,0.30)","(0,0.20,0.30)",round,ok
+"Section 5, Example 1",(C3) P is monotone,true,true,true,ok
+"Section 5, Example 1",(C3) P is irreducible,true,true,true,ok
+"Section 5, Example 1",(C3) p22 <= p12 (0.05 <= 0.10),true,true,true,ok
+"Section 5, Example 1",(C3) p23 > p13 (0.20 > 0),true,true,true,ok
+"Section 4.4, Corollary 2","rho* for lam = 0.99, c1 = 3, c2 = 10",4.56,4.56,round,ok
+"Section 4.4, Corollary 2","rho* for lam = 0.95, c1 = 1, c2 = 10",2.28,2.28,round,ok
+"Table 1, r2 = 1.00",xi(1),0.6038,0.6038,round,ok
+"Table 1, r2 = 1.00",lower bound xi_L(1)^+,0.6010,0.6010,round,ok
+"Table 1, r2 = 1.00",upper bound xi_U(1)^+,0.6430,0.6430,round,ok
+"Table 1, r2 = 1.00",xi(2),0.6710,0.6710,round,ok
+"Table 1, r2 = 1.00",lower bound xi_L(2)^+,0.6710,0.6710,round,ok
+"Table 1, r2 = 1.00",upper bound xi_U(2)^+,0.7709,0.7709,round,ok
+"Table 1, r2 = 1.00",kappa_1,0.1602,0.1602,round,ok
+"Table 1, r2 = 1.00",kappa_2,0.3288,0.3288,round,ok
+"Table 1, r2 = 1.00",xi(3) = 0,true,true,true,ok
+"Table 1, r2 = 1.00","value iteration (N = 20,000) agrees with the exact limits",3.0e-09,1e-6,le,ok
+"Table 1, r2 = 1.05",xi(1),0.6034,0.6034,round,ok
+"Table 1, r2 = 1.05",lower bound xi_L(1)^+,0.6016,0.6016,round,ok
+"Table 1, r2 = 1.05",upper bound xi_U(1)^+,0.6431,0.6431,round,ok
+"Table 1, r2 = 1.05",xi(2),0.6547,0.6547,round,ok
+"Table 1, r2 = 1.05",lower bound xi_L(2)^+,0.6547,0.6547,round,ok
+"Table 1, r2 = 1.05",upper bound xi_U(2)^+,0.7595,0.7595,round,ok
+"Table 1, r2 = 1.05",kappa_1,0.1612,0.1612,round,ok
+"Table 1, r2 = 1.05",kappa_2,0.3295,0.3295,round,ok
+"Table 1, r2 = 1.05",xi(3) = 0,true,true,true,ok
+"Table 1, r2 = 1.05","value iteration (N = 20,000) agrees with the exact limits",2.9e-09,1e-6,le,ok
+"Table 1, r2 = 1.10",xi(1),0.6031,0.6031,round,ok
+"Table 1, r2 = 1.10",lower bound xi_L(1)^+,0.6022,0.6022,round,ok
+"Table 1, r2 = 1.10",upper bound xi_U(1)^+,0.6433,0.6433,round,ok
+"Table 1, r2 = 1.10",xi(2),0.6385,0.6385,round,ok
+"Table 1, r2 = 1.10",lower bound xi_L(2)^+,0.6385,0.6385,round,ok
+"Table 1, r2 = 1.10",upper bound xi_U(2)^+,0.7481,0.7481,round,ok
+"Table 1, r2 = 1.10",kappa_1,0.1622,0.1622,round,ok
+"Table 1, r2 = 1.10",kappa_2,0.3301,0.3301,round,ok
+"Table 1, r2 = 1.10",xi(3) = 0,true,true,true,ok
+"Table 1, r2 = 1.10","value iteration (N = 20,000) agrees with the exact limits",9.4e-10,1e-6,le,ok
+"Section 5, Example 1",control limits for r2 = 1,"(0.6038,0.6710,0)","(0.6038,0.6710,0)",round,ok
+"Section 5, Example 1",Step 1: mu(3) = 1 - 2 ln 9.5,-3.50,-3.50,round,ok
+"Section 5, Example 1",Step 2: nu(1) = 1 - 0.1 ln 171,0.486,0.486,round,ok
+"Section 5, Example 1",Step 2: nu(2) = nu(1),true,true,true,ok
+"Section 5, Example 1","Step 2: option values (omega_1, omega_2)","(0.8817,0.9046)","(0.8817,0.9046)",round,ok
+"Section 5, Example 1",Step 3: kappa_2,0.3288,0.3288,round,ok
+"Section 5, Example 1",Step 3: kappa_1,0.1602,0.1602,round,ok
+"Section 5, Example 1",Step 3: kappa_2 / kappa_1 ('about twice'),2.05,,info,info
+"Section 5, Example 1",Step 4: xi_L(1),0.6010,0.6010,round,ok
+"Section 5, Example 1",Step 4: xi_L(2),0.6710,0.6710,round,ok
+"Section 5, Example 1",Step 4: xi(2) equals its lower bound xi_L(2),true,true,true,ok
+"Section 5, Example 1",reversal xi(2) > xi(1) persists for all r2 < r2*,1.2078,1.2078,round,ok
+Section 5,"degradation-rate advantage outweighed by anticipation, r2* - 1",20.8%,about 20%,info,info
+Sections 5 and 9,failure risk before the next inspection at xi(1) (state 1),1.9%,1.9%,round,ok
+Sections 5 and 9,failure risk at xi(2) (state 2) = kappa_2 / (kappa_2 + a),3.7%,3.7%,round,ok
+Sections 5 and 9,"failure risk at xi(2), computed directly",3.7%,3.7%,round,ok
+Sections 5 and 9,"failure risk accepted by the myopic rule, c1 / (lam c2)",10.5%,10.5%,round,ok
+Section 5,"min over x of V(x,2) - V(x,1), r2 = 1 (exact)",0.0718,0.07,ge,ok
+Section 5,"min over x of V(x,2) - V(x,1), r2 = 1 (value iteration, N = 20,000)",0.0718,0.07,ge,ok
+Figure 1 caption,"r = (1, 1.05, 20): min over x of D(x, 3)",4.9030,0,ge,ok
+Section 5,"limits with second row (0.5, 0.3, 0.2), r = (1, 1.05, 20)","(0.6025,0.6526,0)","(0.6025,0.6526,0)",round,ok
+Section 5,"limits for r = (1, 1, 1.5), (C2) fails","(0.6058,0.6142,0.4657)","(0.6058,0.6142,0.4657)",round,ok
+Section 5,"value iteration (N = 20,000) confirms the limits for r = (1, 1, 1.5)",1.1e-09,1e-6,le,ok
+Section 5,"limits for r = (1, 1, 3), (C2) fails","(0.6053,0.6487,0.1633)","(0.6053,0.6487,0.1633)",round,ok
+Section 5,"value iteration (N = 20,000) confirms the limits for r = (1, 1, 3)",1.3e-09,1e-6,le,ok
+Section 3,limits of Example 1 (r2 = 1) under exact discounting,"(0.6187,0.6854,0)","(0.6187,0.6854,0)",round,ok
+Section 9,"range [nu, mu] for the mild states: nu",0.486,0.486,round,ok
+Section 9,"range [nu, mu] for the mild states: mu",0.775,0.775,round,ok
+Section 9,mu(2) = mu(1),true,true,true,ok
+Section 9,calm state: xi_L(1),0.601,0.601,round,ok
+Section 9,calm state: xi_U(1),0.643,0.643,round,ok
+Section 9,unsettled state: xi_L(2),0.671,0.671,round,ok
+Section 9,unsettled state: xi_U(2),0.771,0.771,round,ok

@@ -1,0 +1,7 @@
+where,quantity,reproduced,paper,check,status
+Section 8.1,"value iteration (N = 20,000) vs exact limits, Example 1 and the two benchmarks: max error",6.6e-09,6.6e-09,round,ok
+Section 8.1,"Monte Carlo: random instance used (largest best-monotone penalty, m = 4, 0.85 <= lam <= 0.97)",7169,,info,info
+Section 8.1,Monte Carlo: simulated paths per estimate,1e+05,1e+05,round,ok
+Section 8.1,"Monte Carlo: estimates (5 policies, 2 instances, all starting states)",35,35,round,ok
+Section 8.1,Monte Carlo: 95% confidence intervals containing the exact cost,33,33,round,ok
+Section 8.1,Monte Carlo: largest |z| score,2.84,,info,info

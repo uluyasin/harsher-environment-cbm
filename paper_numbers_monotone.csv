@@ -1,0 +1,15 @@
+where,quantity,reproduced,paper,check,status
+Section 8.3,instances with non-monotone optimal limits,729,729,round,ok
+Section 8.3,largest relative disagreement of the two optimizers,1.9e-12,2e-12,le,ok
+Section 8.3,best monotone policy: median relative cost increase,2.9e-06,2.9e-06,round,ok
+"Section 8.3, 9, 10, abstract",best monotone policy: largest relative cost increase,0.55%,0.55%,round,ok
+Section 8.3,best monotone policy: largest increase for a single starting state,0.56%,0.56%,round,ok
+Section 8.3,Example 1 with r2 = 1: cost increase,0.24%,0.24%,round,ok
+Section 8.3,Example 1 with r2 = 1.05: cost increase,0.15%,0.15%,round,ok
+Section 8.3,Example 1 with r2 = 1.1: cost increase,0.07%,0.07%,round,ok
+Section 8.3,Spearman rank correlation of the cost increase with the reversal size,0.89,0.89,round,ok
+Section 8.3,log-log slope of the cost increase against the reversal size (Theil-Sen),1.58,1.58,round,ok
+Section 8.3,"Example 1, r2 = 1: best monotone limit in state 1",0.611,0.611,round,ok
+Section 8.3,"Example 1, r2 = 1: best monotone limit in state 2",0.611,0.611,round,ok
+Section 8.3,"Example 1, r2 = 1: states 1 and 2 share a common limit",true,true,true,ok
+"Section 8.3, 9",isotonic pooling of the optimal limits: largest cost increase,0.74%,0.74%,round,ok

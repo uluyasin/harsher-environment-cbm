@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cbmlimits"
+version = "1.0.0"
+description = "Control limits for condition-based maintenance under Markov-modulated degradation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[tool.setuptools]
+packages = ["cbmlimits"]

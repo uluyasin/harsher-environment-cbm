@@ -1,0 +1,7 @@
+where,quantity,reproduced,paper,check,status
+Section 8.2,Nelder-Mead searches,96,96,round,ok
+Section 8.2,largest value of xi(2) - xi(1) found,-1.2e-11,-1.2e-11,round,ok
+Section 8.2,"control limits at that point (xi(1), xi(2))","(0.999999902942, 0.99999990293)",,info,info
+Section 8.2,largest value of (xi(2) - xi(1)) / (r2/r1 - 1) found,-2.7e-10,-2.7e-10,round,ok
+Section 8.2,"control limits at that point (xi(1), xi(2))","(2.18824524212e-06, 0)",,info,info
+Section 8.2,no search found a violation (all values <= 0),true,true,true,ok

@@ -1,0 +1,229 @@
+file,where,quantity,reproduced,paper,check,status
+results/computation/paper_numbers_scaling.csv,Section 8.5,run time of the exact algorithm grows like m^k: k,2.8,2.7,machine,machine-dependent
+results/computation/paper_numbers_scaling.csv,Section 8.5,median run time for m = 2 (ms; 'a few milliseconds'),5.4,a few,machine,machine-dependent
+results/computation/paper_numbers_scaling.csv,Section 8.5,median run time for m = 64 (s; 'about 40 seconds'),43,about 40,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 500",4.3e-06,4.3e-06,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 1,000",9.4e-07,9.4e-07,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 2,000",2.9e-07,2.9e-07,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 5,000",4.3e-08,4.3e-08,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 10,000",8.5e-09,8.5e-09,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): error of value iteration, N = 20,000",2.9e-09,2.9e-09,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 500",2.5e-06,2.5e-06,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 1,000",1.0e-06,1.0e-06,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 2,000",3.3e-07,3.3e-07,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 5,000",4.5e-08,4.5e-08,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 10,000",1.2e-08,1.2e-08,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): error of value iteration, N = 20,000",2.5e-09,2.5e-09,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 500",1.9e-05,1.9e-05,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 1,000",7.4e-06,7.4e-06,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 2,000",1.7e-06,1.7e-06,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 5,000",2.3e-07,2.3e-07,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 10,000",8.0e-08,8.0e-08,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): error of value iteration, N = 20,000",6.6e-09,6.6e-09,round,ok
+results/computation/paper_numbers_vi.csv,Table S1,"Example 1, r2 = 1.05 (m = 3): time of the exact algorithm (s)",0.0406,0.0390,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, monotone environment (m = 8): time of the exact algorithm (s)",0.0650,0.0622,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Table S1,"Benchmark, non-monotone environment (m = 8): time of the exact algorithm (s)",0.173,0.170,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,exact algorithm: shortest time (ms),41,39,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,exact algorithm: longest time (ms),173,170,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,"value iteration: smallest grid reaching error 1e-8, smallest over the cases","10,000","10,000",round,ok
+results/computation/paper_numbers_vi.csv,Section 8.5,"value iteration: smallest grid reaching error 1e-8, largest over the cases","20,000","20,000",round,ok
+results/computation/paper_numbers_vi.csv,Section 8.5,value iteration at that grid: times slower than the exact algorithm (min),7,7,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,value iteration at that grid: times slower than the exact algorithm (max),260,273,machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,cases and grids where value iteration is faster,"Benchmark, non-monotone environment (m = 8): N = 500;1000;2000","non-monotone benchmark, N <= 2,000",machine,machine-dependent
+results/computation/paper_numbers_vi.csv,Section 8.5,"non-monotone benchmark: smallest error of value iteration with N <= 2,000",1.7e-06,1.7e-06,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",a = lam c2 - c1,8.5,8.5,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C1) requires r < q psi / ln[lam (c2 - c1) / ((1 - lam) c1)] (rounded down),1.9448,1.9448,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C2) requires r3 >= q psi / ln[lam c2 / c1] (rounded up),4.4419,4.4419,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1","row tail sums of P, k = 2","(0.10,0.25,0.60)","(0.10,0.25,0.60)",round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1","row tail sums of P, k = 3","(0,0.20,0.30)","(0,0.20,0.30)",round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C3) P is monotone,true,true,true,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C3) P is irreducible,true,true,true,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C3) p22 <= p12 (0.05 <= 0.10),true,true,true,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",(C3) p23 > p13 (0.20 > 0),true,true,true,ok
+results/example1/paper_numbers.csv,"Section 4.4, Corollary 2","rho* for lam = 0.99, c1 = 3, c2 = 10",4.56,4.56,round,ok
+results/example1/paper_numbers.csv,"Section 4.4, Corollary 2","rho* for lam = 0.95, c1 = 1, c2 = 10",2.28,2.28,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",xi(1),0.6038,0.6038,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",lower bound xi_L(1)^+,0.6010,0.6010,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",upper bound xi_U(1)^+,0.6430,0.6430,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",xi(2),0.6710,0.6710,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",lower bound xi_L(2)^+,0.6710,0.6710,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",upper bound xi_U(2)^+,0.7709,0.7709,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",kappa_1,0.1602,0.1602,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",kappa_2,0.3288,0.3288,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00",xi(3) = 0,true,true,true,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.00","value iteration (N = 20,000) agrees with the exact limits",3.0e-09,1e-6,le,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",xi(1),0.6034,0.6034,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",lower bound xi_L(1)^+,0.6016,0.6016,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",upper bound xi_U(1)^+,0.6431,0.6431,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",xi(2),0.6547,0.6547,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",lower bound xi_L(2)^+,0.6547,0.6547,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",upper bound xi_U(2)^+,0.7595,0.7595,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",kappa_1,0.1612,0.1612,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",kappa_2,0.3295,0.3295,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05",xi(3) = 0,true,true,true,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.05","value iteration (N = 20,000) agrees with the exact limits",2.9e-09,1e-6,le,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",xi(1),0.6031,0.6031,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",lower bound xi_L(1)^+,0.6022,0.6022,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",upper bound xi_U(1)^+,0.6433,0.6433,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",xi(2),0.6385,0.6385,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",lower bound xi_L(2)^+,0.6385,0.6385,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",upper bound xi_U(2)^+,0.7481,0.7481,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",kappa_1,0.1622,0.1622,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",kappa_2,0.3301,0.3301,round,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10",xi(3) = 0,true,true,true,ok
+results/example1/paper_numbers.csv,"Table 1, r2 = 1.10","value iteration (N = 20,000) agrees with the exact limits",9.4e-10,1e-6,le,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",control limits for r2 = 1,"(0.6038,0.6710,0)","(0.6038,0.6710,0)",round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 1: mu(3) = 1 - 2 ln 9.5,-3.50,-3.50,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 2: nu(1) = 1 - 0.1 ln 171,0.486,0.486,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 2: nu(2) = nu(1),true,true,true,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1","Step 2: option values (omega_1, omega_2)","(0.8817,0.9046)","(0.8817,0.9046)",round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 3: kappa_2,0.3288,0.3288,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 3: kappa_1,0.1602,0.1602,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 3: kappa_2 / kappa_1 ('about twice'),2.05,,info,info
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 4: xi_L(1),0.6010,0.6010,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 4: xi_L(2),0.6710,0.6710,round,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",Step 4: xi(2) equals its lower bound xi_L(2),true,true,true,ok
+results/example1/paper_numbers.csv,"Section 5, Example 1",reversal xi(2) > xi(1) persists for all r2 < r2*,1.2078,1.2078,round,ok
+results/example1/paper_numbers.csv,Section 5,"degradation-rate advantage outweighed by anticipation, r2* - 1",20.8%,about 20%,info,info
+results/example1/paper_numbers.csv,Sections 5 and 9,failure risk before the next inspection at xi(1) (state 1),1.9%,1.9%,round,ok
+results/example1/paper_numbers.csv,Sections 5 and 9,failure risk at xi(2) (state 2) = kappa_2 / (kappa_2 + a),3.7%,3.7%,round,ok
+results/example1/paper_numbers.csv,Sections 5 and 9,"failure risk at xi(2), computed directly",3.7%,3.7%,round,ok
+results/example1/paper_numbers.csv,Sections 5 and 9,"failure risk accepted by the myopic rule, c1 / (lam c2)",10.5%,10.5%,round,ok
+results/example1/paper_numbers.csv,Section 5,"min over x of V(x,2) - V(x,1), r2 = 1 (exact)",0.0718,0.07,ge,ok
+results/example1/paper_numbers.csv,Section 5,"min over x of V(x,2) - V(x,1), r2 = 1 (value iteration, N = 20,000)",0.0718,0.07,ge,ok
+results/example1/paper_numbers.csv,Figure 1 caption,"r = (1, 1.05, 20): min over x of D(x, 3)",4.9030,0,ge,ok
+results/example1/paper_numbers.csv,Section 5,"limits with second row (0.5, 0.3, 0.2), r = (1, 1.05, 20)","(0.6025,0.6526,0)","(0.6025,0.6526,0)",round,ok
+results/example1/paper_numbers.csv,Section 5,"limits for r = (1, 1, 1.5), (C2) fails","(0.6058,0.6142,0.4657)","(0.6058,0.6142,0.4657)",round,ok
+results/example1/paper_numbers.csv,Section 5,"value iteration (N = 20,000) confirms the limits for r = (1, 1, 1.5)",1.1e-09,1e-6,le,ok
+results/example1/paper_numbers.csv,Section 5,"limits for r = (1, 1, 3), (C2) fails","(0.6053,0.6487,0.1633)","(0.6053,0.6487,0.1633)",round,ok
+results/example1/paper_numbers.csv,Section 5,"value iteration (N = 20,000) confirms the limits for r = (1, 1, 3)",1.3e-09,1e-6,le,ok
+results/example1/paper_numbers.csv,Section 3,limits of Example 1 (r2 = 1) under exact discounting,"(0.6187,0.6854,0)","(0.6187,0.6854,0)",round,ok
+results/example1/paper_numbers.csv,Section 9,"range [nu, mu] for the mild states: nu",0.486,0.486,round,ok
+results/example1/paper_numbers.csv,Section 9,"range [nu, mu] for the mild states: mu",0.775,0.775,round,ok
+results/example1/paper_numbers.csv,Section 9,mu(2) = mu(1),true,true,true,ok
+results/example1/paper_numbers.csv,Section 9,calm state: xi_L(1),0.601,0.601,round,ok
+results/example1/paper_numbers.csv,Section 9,calm state: xi_U(1),0.643,0.643,round,ok
+results/example1/paper_numbers.csv,Section 9,unsettled state: xi_L(2),0.671,0.671,round,ok
+results/example1/paper_numbers.csv,Section 9,unsettled state: xi_U(2),0.771,0.771,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,xi(2) for p23 = 0.05,0.626,0.626,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,xi(2) for p23 = 0.30,0.692,0.692,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,xi(2) increases with p23,true,true,true,ok
+results/example1/paper_numbers_storm.csv,Section 9,range of xi(1) over p23 ('stays near 0.604'),0.6038-0.6047,near 0.604,info,info
+results/example1/paper_numbers_storm.csv,Section 9,break-even r2* - 1 for p23 = 0.05,5.8%,5.8%,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,break-even r2* - 1 for p23 = 0.30,29.5%,29.5%,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,break-even r2* for p23 = 0.20 (Example 1),1.2078,1.2078,round,ok
+results/example1/paper_numbers_storm.csv,Section 9,percent of extra speed offset per percentage point of storm probability,0.94,about 1,info,info
+results/inspection_rate/paper_numbers.csv,Section 8.4,"Example 1, r = (1, 1.05, 20): limits become ordered between q =",153,153,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,... and q =,196,196,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,eight-state benchmark (non-monotone environment): limits become ordered between q =,119,119,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,... and q =,153,153,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,r1 = r2: the reversal persists over the whole range of q,true,true,true,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,r1 = r2: largest value of q [xi_q(2) - xi_q(1)],0.84,0.84,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,... attained at q =,44,44,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,r1 = r2: q [xi_q(2) - xi_q(1)] at q = 3000,0.039,0.039,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,largest fixed-point residual in the sweeps,7.5e-13,1e-9,le,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 8",2.266,2.266,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 50",2.470,2.470,round,ok
+results/inspection_rate/paper_numbers.csv,Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 1000",2.414,2.414,round,ok
+results/instances/paper_numbers.csv,Section 8.1,random draws,"7,600","7,600",round,ok
+results/instances/paper_numbers.csv,Section 8.1,draws discarded because lam c2 <= c1,44,44,round,ok
+results/instances/paper_numbers.csv,Section 8.1,instances,"7,556","7,556",round,ok
+results/instances/paper_numbers.csv,Section 8.1,instances with m = 2,"2,970","2,970",round,ok
+results/instances/paper_numbers.csv,Section 8.1,instances with m = 3,"2,990","2,990",round,ok
+results/instances/paper_numbers.csv,Section 8.1,instances with m = 4,"1,596","1,596",round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 2, close rates (seeds 0-1499)","1,485","1,485",round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 2, wide rates (seeds 1500-2999)","1,485","1,485",round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 3, close rates (seeds 3000-4499)","1,496","1,496",round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 3, wide rates (seeds 4500-5999)","1,494","1,494",round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 4, close rates (seeds 6000-6799)",799,799,round,ok
+results/instances/paper_numbers.csv,Table 2,"instances, m = 4, wide rates (seeds 6800-7599)",797,797,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,instances with non-monotone optimal limits,729,729,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,largest relative disagreement of the two optimizers,1.9e-12,2e-12,le,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,best monotone policy: median relative cost increase,2.9e-06,2.9e-06,round,ok
+results/random/paper_numbers_monotone.csv,"Section 8.3, 9, 10, abstract",best monotone policy: largest relative cost increase,0.55%,0.55%,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,best monotone policy: largest increase for a single starting state,0.56%,0.56%,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,Example 1 with r2 = 1: cost increase,0.24%,0.24%,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,Example 1 with r2 = 1.05: cost increase,0.15%,0.15%,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,Example 1 with r2 = 1.1: cost increase,0.07%,0.07%,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,Spearman rank correlation of the cost increase with the reversal size,0.89,0.89,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,log-log slope of the cost increase against the reversal size (Theil-Sen),1.58,1.58,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,"Example 1, r2 = 1: best monotone limit in state 1",0.611,0.611,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,"Example 1, r2 = 1: best monotone limit in state 2",0.611,0.611,round,ok
+results/random/paper_numbers_monotone.csv,Section 8.3,"Example 1, r2 = 1: states 1 and 2 share a common limit",true,true,true,ok
+results/random/paper_numbers_monotone.csv,"Section 8.3, 9",isotonic pooling of the optimal limits: largest cost increase,0.74%,0.74%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,instances solved,"7,556","7,556",round,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,largest fixed-point residual,4.07e-13,4.1e-13,le,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,every fixed point satisfies d_j > -c2,true,true,true,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,"largest violation of d in [-c1, a]^m ('rounding errors of order 1e-15')",4.4e-15,1e-14,le,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,"policy evaluation (Proposition 4) vs optimal cost, max abs. difference",1.03e-09,1.1e-9,le,ok
+results/random/paper_numbers_solutions.csv,Section 8.1,instances solved by the first root-finding attempt,"7,265",,info,info
+results/random/paper_numbers_solutions.csv,Section 8.2,violations among the two-state instances,0,0,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.2,"share of instances with non-monotone limits, m = 3",12.4%,12.4%,round,ok
+results/random/paper_numbers_solutions.csv,"Section 1, abstract","share of instances with non-monotone limits, m = 3",12%,12%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.2,"share of instances with non-monotone limits, m = 4",22.4%,22.4%,round,ok
+results/random/paper_numbers_solutions.csv,"Section 1, abstract","share of instances with non-monotone limits, m = 4",22%,22%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.2,largest increase of a control limit from one state to the next,0.134,0.134,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.2,largest increase as a share of the failure level psi = 1,13%,13%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,instances with non-monotone optimal limits,729,729,round,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,two-state instances,"2,970","2,970",round,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,"two-state instances in which both states keep new units (xi(1), xi(2) > 0)","2,389","2,389",round,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,instances among these without omega_2 < omega_1 and kappa_2 > kappa_1,13,13,round,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,largest |omega_1 - omega_2| in these remaining instances,1.1e-15,1e-14,le,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,"p22 > p12 in all two-state instances (monotone P, strict)",true,true,true,ok
+results/random/paper_numbers_solutions.csv,Section 6.2,xi(1) >= xi(2) in all two-state instances,true,true,true,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,instances with J(xi) > 1e-6 (myopic rule evaluated),"7,388","7,388",round,ok
+results/random/paper_numbers_solutions.csv,"Section 8.3, 9, 10, abstract",myopic rule: median relative cost increase,29%,29%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,myopic rule: 90th percentile,80%,80%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,myopic rule: share of instances within 1% of the optimal cost,21%,21%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,myopic rule: median loss in the lowest quartile of lam,3.1%,3.1%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,myopic rule: median loss in the highest quartile of lam,57%,57%,round,ok
+results/random/paper_numbers_solutions.csv,Section 8.3,optimal limits never exceed the clipped myopic limits (Corollary 1),true,true,true,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates",instances,"1,485","1,485",round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates",violations,0 (0.0%),0 (0.0%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates",max. increase,---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates","penalty, best monotone: median",---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates","penalty, best monotone: max.",---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, close rates","penalty, myopic: median",37.7%,37.7%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates",instances,"1,485","1,485",round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates",violations,0 (0.0%),0 (0.0%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates",max. increase,---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates","penalty, best monotone: median",---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates","penalty, best monotone: max.",---,---,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 2, wide rates","penalty, myopic: median",22.6%,22.6%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates",instances,"1,496","1,496",round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates",violations,136 (9.1%),136 (9.1%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates",max. increase,0.055,0.055,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates","penalty, best monotone: median",6.0e-07,6.0e-07,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates","penalty, best monotone: max.",0.45%,0.45%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, close rates","penalty, myopic: median",42.7%,42.7%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates",instances,"1,494","1,494",round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates",violations,236 (15.8%),236 (15.8%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates",max. increase,0.134,0.134,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates","penalty, best monotone: median",7.0e-06,7.0e-06,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates","penalty, best monotone: max.",0.21%,0.21%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 3, wide rates","penalty, myopic: median",20.0%,20.0%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates",instances,799,799,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates",violations,125 (15.6%),125 (15.6%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates",max. increase,0.041,0.041,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates","penalty, best monotone: median",1.4e-06,1.4e-06,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates","penalty, best monotone: max.",0.041%,0.041%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, close rates","penalty, myopic: median",39.8%,39.8%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates",instances,797,797,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates",violations,232 (29.1%),232 (29.1%),round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates",max. increase,0.095,0.095,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates","penalty, best monotone: median",6.2e-06,6.2e-06,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates","penalty, best monotone: max.",0.55%,0.55%,round,ok
+results/random/paper_numbers_table2.csv,"Table 2, m = 4, wide rates","penalty, myopic: median",8.7%,8.7%,round,ok
+results/random/paper_numbers_table2.csv,Table 2 caption,instances with J(xi) > 1e-6 (myopic rule),"7,388","7,388",round,ok
+results/two_state/paper_numbers.csv,Section 8.2,Nelder-Mead searches,96,96,round,ok
+results/two_state/paper_numbers.csv,Section 8.2,largest value of xi(2) - xi(1) found,-1.2e-11,-1.2e-11,round,ok
+results/two_state/paper_numbers.csv,Section 8.2,"control limits at that point (xi(1), xi(2))","(0.999999902942, 0.99999990293)",,info,info
+results/two_state/paper_numbers.csv,Section 8.2,largest value of (xi(2) - xi(1)) / (r2/r1 - 1) found,-2.7e-10,-2.7e-10,round,ok
+results/two_state/paper_numbers.csv,Section 8.2,"control limits at that point (xi(1), xi(2))","(2.18824524212e-06, 0)",,info,info
+results/two_state/paper_numbers.csv,Section 8.2,no search found a violation (all values <= 0),true,true,true,ok
+results/validation/paper_numbers.csv,Section 8.1,"value iteration (N = 20,000) vs exact limits, Example 1 and the two benchmarks: max error",6.6e-09,6.6e-09,round,ok
+results/validation/paper_numbers.csv,Section 8.1,"Monte Carlo: random instance used (largest best-monotone penalty, m = 4, 0.85 <= lam <= 0.97)",7169,,info,info
+results/validation/paper_numbers.csv,Section 8.1,Monte Carlo: simulated paths per estimate,1e+05,1e+05,round,ok
+results/validation/paper_numbers.csv,Section 8.1,"Monte Carlo: estimates (5 policies, 2 instances, all starting states)",35,35,round,ok
+results/validation/paper_numbers.csv,Section 8.1,Monte Carlo: 95% confidence intervals containing the exact cost,33,33,round,ok
+results/validation/paper_numbers.csv,Section 8.1,Monte Carlo: largest |z| score,2.84,,info,info

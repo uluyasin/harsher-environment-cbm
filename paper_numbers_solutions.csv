@@ -1,0 +1,28 @@
+where,quantity,reproduced,paper,check,status
+Section 8.1,instances solved,"7,556","7,556",round,ok
+Section 8.1,largest fixed-point residual,4.07e-13,4.1e-13,le,ok
+Section 8.1,every fixed point satisfies d_j > -c2,true,true,true,ok
+Section 8.1,"largest violation of d in [-c1, a]^m ('rounding errors of order 1e-15')",4.4e-15,1e-14,le,ok
+Section 8.1,"policy evaluation (Proposition 4) vs optimal cost, max abs. difference",1.03e-09,1.1e-9,le,ok
+Section 8.1,instances solved by the first root-finding attempt,"7,265",,info,info
+Section 8.2,violations among the two-state instances,0,0,round,ok
+Section 8.2,"share of instances with non-monotone limits, m = 3",12.4%,12.4%,round,ok
+"Section 1, abstract","share of instances with non-monotone limits, m = 3",12%,12%,round,ok
+Section 8.2,"share of instances with non-monotone limits, m = 4",22.4%,22.4%,round,ok
+"Section 1, abstract","share of instances with non-monotone limits, m = 4",22%,22%,round,ok
+Section 8.2,largest increase of a control limit from one state to the next,0.134,0.134,round,ok
+Section 8.2,largest increase as a share of the failure level psi = 1,13%,13%,round,ok
+Section 8.3,instances with non-monotone optimal limits,729,729,round,ok
+Section 6.2,two-state instances,"2,970","2,970",round,ok
+Section 6.2,"two-state instances in which both states keep new units (xi(1), xi(2) > 0)","2,389","2,389",round,ok
+Section 6.2,instances among these without omega_2 < omega_1 and kappa_2 > kappa_1,13,13,round,ok
+Section 6.2,largest |omega_1 - omega_2| in these remaining instances,1.1e-15,1e-14,le,ok
+Section 6.2,"p22 > p12 in all two-state instances (monotone P, strict)",true,true,true,ok
+Section 6.2,xi(1) >= xi(2) in all two-state instances,true,true,true,ok
+Section 8.3,instances with J(xi) > 1e-6 (myopic rule evaluated),"7,388","7,388",round,ok
+"Section 8.3, 9, 10, abstract",myopic rule: median relative cost increase,29%,29%,round,ok
+Section 8.3,myopic rule: 90th percentile,80%,80%,round,ok
+Section 8.3,myopic rule: share of instances within 1% of the optimal cost,21%,21%,round,ok
+Section 8.3,myopic rule: median loss in the lowest quartile of lam,3.1%,3.1%,round,ok
+Section 8.3,myopic rule: median loss in the highest quartile of lam,57%,57%,round,ok
+Section 8.3,optimal limits never exceed the clipped myopic limits (Corollary 1),true,true,true,ok

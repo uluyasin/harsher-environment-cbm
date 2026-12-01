@@ -1,0 +1,13 @@
+where,quantity,reproduced,paper,check,status
+Section 8.4,"Example 1, r = (1, 1.05, 20): limits become ordered between q =",153,153,round,ok
+Section 8.4,... and q =,196,196,round,ok
+Section 8.4,eight-state benchmark (non-monotone environment): limits become ordered between q =,119,119,round,ok
+Section 8.4,... and q =,153,153,round,ok
+Section 8.4,r1 = r2: the reversal persists over the whole range of q,true,true,true,ok
+Section 8.4,r1 = r2: largest value of q [xi_q(2) - xi_q(1)],0.84,0.84,round,ok
+Section 8.4,... attained at q =,44,44,round,ok
+Section 8.4,r1 = r2: q [xi_q(2) - xi_q(1)] at q = 3000,0.039,0.039,round,ok
+Section 8.4,largest fixed-point residual in the sweeps,7.5e-13,1e-9,le,ok
+Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 8",2.266,2.266,round,ok
+Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 50",2.470,2.470,round,ok
+Section 8.4,"Example 4 of Ulukus et al. (2012) with c1 = 1, c2 = 1.1: V_q(0,1) for q = 1000",2.414,2.414,round,ok

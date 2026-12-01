@@ -1,0 +1,14 @@
+{
+ "cpu": "13th Gen Intel(R) Core(TM) i9-13900HX",
+ "logical_cpus": 32,
+ "platform": "Windows-10-10.0.26300-SP0",
+ "python": "3.11.17",
+ "numpy": "2.4.6",
+ "scipy": "1.17.1",
+ "affinity": "logical processor 4 (SetProcessAffinityMask ok=True)",
+ "threads": {
+  "OMP_NUM_THREADS": "1",
+  "MKL_NUM_THREADS": "1",
+  "OPENBLAS_NUM_THREADS": "1"
+ }
+}

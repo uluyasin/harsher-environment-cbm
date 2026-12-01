@@ -1,0 +1,13 @@
+where,quantity,reproduced,paper,check,status
+Section 8.1,random draws,"7,600","7,600",round,ok
+Section 8.1,draws discarded because lam c2 <= c1,44,44,round,ok
+Section 8.1,instances,"7,556","7,556",round,ok
+Section 8.1,instances with m = 2,"2,970","2,970",round,ok
+Section 8.1,instances with m = 3,"2,990","2,990",round,ok
+Section 8.1,instances with m = 4,"1,596","1,596",round,ok
+Table 2,"instances, m = 2, close rates (seeds 0-1499)","1,485","1,485",round,ok
+Table 2,"instances, m = 2, wide rates (seeds 1500-2999)","1,485","1,485",round,ok
+Table 2,"instances, m = 3, close rates (seeds 3000-4499)","1,496","1,496",round,ok
+Table 2,"instances, m = 3, wide rates (seeds 4500-5999)","1,494","1,494",round,ok
+Table 2,"instances, m = 4, close rates (seeds 6000-6799)",799,799,round,ok
+Table 2,"instances, m = 4, wide rates (seeds 6800-7599)",797,797,round,ok

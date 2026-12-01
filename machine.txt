@@ -1,0 +1,5 @@
+Run times reported in the paper (Table S1 and Figure 2(b): exact_vs_vi.csv; scaling in m: scaling.csv).
+Processor: 13th Gen Intel(R) Core(TM) i9-13900HX, 32 logical processors; Windows; Python 3.11.17, NumPy 2.4.6, SciPy 1.17.1;
+one BLAS/OpenMP thread (OMP_NUM_THREADS = MKL_NUM_THREADS = OPENBLAS_NUM_THREADS = 1).
+exact_vs_vi.csv: process pinned to logical processor 4 (a performance core); median of five runs.
+scaling.csv: not pinned; the runs for m <= 32 and for m = 64 were made in two processes running at the same time.
